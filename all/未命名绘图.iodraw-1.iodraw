@@ -1,0 +1,545 @@
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" version="24.7.17">
+  <diagram name="第 1 页" id="MuAyNWtHEqlEoo1-PlYt">
+    <mxGraphModel dx="1500" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-60" value="开始" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="206" y="190" width="53" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-61" value="运行计时&#xa;是否满 1 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="165" y="266" width="134" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-62" value="更新运行时间戳&#xa;运行时间累计 +1 秒" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="201" y="465" width="182" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-63" value="写入运行时间 RAM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="204" y="592" width="175" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-64" value="是否满足&#xa;出光条件" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="173" y="683" width="119" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-65" value="刷新无出光时间戳&#xa;记录当前时刻" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="867" width="174" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-66" value="出光计时&#xa;是否满 1 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="981" width="134" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-67" value="累计出光时间 +1 秒&#xa;更新出光时间 RAM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1187" width="182" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-68" value="RTC 保存&#xa;是否满 30 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="164" y="1293" width="142" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-69" value="连续无出光&#xa;是否达到 1 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="286" y="974" width="148" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-70" value="刷新两个时间戳&#xa;暂停出光时间累计" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="336" y="1187" width="172" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-71" value="使能 RTC 备份寄存器" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="200" y="1500" width="193" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-72" value="保存运行时间&#xa;DR2 / DR3" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="224" y="1591" width="145" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-73" value="保存出光时间&#xa;DR4 / DR5" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="224" y="1717" width="145" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-74" value="关闭 RTC 备份寄存器" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="201" y="1824" width="192" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-75" value="启动延时大于 0&#xa;且计时满 500ms" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="154" y="1915" width="162" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-76" value="更新启动延时时戳&#xa;剩余延时减 500ms" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="210" y="2142" width="175" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-77" value="结束" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="209" y="2248" width="52" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-78" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-60" target="Os8hejt5Fy-a_zh2O_Aq-61">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-79" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.8;exitY=1;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-61" target="Os8hejt5Fy-a_zh2O_Aq-62">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="292" y="433" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-80" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-62" target="Os8hejt5Fy-a_zh2O_Aq-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-81" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.21;exitY=1;entryX=0.14;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-61" target="Os8hejt5Fy-a_zh2O_Aq-64">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="173" y="433" />
+              <mxPoint x="173" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-82" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.86;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-63" target="Os8hejt5Fy-a_zh2O_Aq-64">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="292" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-83" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.87;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-64" target="Os8hejt5Fy-a_zh2O_Aq-65">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="107" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-84" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-65" target="Os8hejt5Fy-a_zh2O_Aq-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-85" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.8;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-66" target="Os8hejt5Fy-a_zh2O_Aq-67">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="171" y="1154" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-86" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.2;exitY=1;entryX=0;entryY=0.26;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-66" target="Os8hejt5Fy-a_zh2O_Aq-68">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="43" y="1154" />
+              <mxPoint x="43" y="1271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-87" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.16;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-67" target="Os8hejt5Fy-a_zh2O_Aq-68">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="171" y="1271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-88" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.86;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-64" target="Os8hejt5Fy-a_zh2O_Aq-69">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-89" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.79;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-69" target="Os8hejt5Fy-a_zh2O_Aq-70">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="422" y="1154" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-90" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.21;exitY=1;entryX=0.84;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-69" target="Os8hejt5Fy-a_zh2O_Aq-68">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="299" y="1154" />
+              <mxPoint x="299" y="1271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-91" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=1;entryY=0.25;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-70" target="Os8hejt5Fy-a_zh2O_Aq-68">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="422" y="1271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-92" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.8;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-68" target="Os8hejt5Fy-a_zh2O_Aq-71">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="1468" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-93" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-71" target="Os8hejt5Fy-a_zh2O_Aq-72">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-94" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-72" target="Os8hejt5Fy-a_zh2O_Aq-73">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-95" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-73" target="Os8hejt5Fy-a_zh2O_Aq-74">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-96" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.2;exitY=1;entryX=0.2;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-68" target="Os8hejt5Fy-a_zh2O_Aq-75">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="173" y="1468" />
+              <mxPoint x="173" y="1892" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-97" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.8;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-74" target="Os8hejt5Fy-a_zh2O_Aq-75">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="1892" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-98" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=1;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-75" target="Os8hejt5Fy-a_zh2O_Aq-76">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="2109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-99" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.23;exitY=1;entryX=0.01;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-75" target="Os8hejt5Fy-a_zh2O_Aq-77">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="173" y="2109" />
+              <mxPoint x="173" y="2226" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-100" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.99;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-76" target="Os8hejt5Fy-a_zh2O_Aq-77">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="2226" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-101" value="Person" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="1690" width="160" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-102" value="-name: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-101">
+          <mxGeometry y="26" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-103" value="-birthDate: Date" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-101">
+          <mxGeometry y="52" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-104" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-101">
+          <mxGeometry y="78" width="160" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-105" value="+getName(): String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-101">
+          <mxGeometry y="86" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-106" value="+setName(String): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-101">
+          <mxGeometry y="112" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-107" value="+isBirthday(): boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-101">
+          <mxGeometry y="138" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-108" value="Address" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;" vertex="1" parent="1">
+          <mxGeometry x="620" y="1690" width="160" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-109" value="-street: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-108">
+          <mxGeometry y="26" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-110" value="-city: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-108">
+          <mxGeometry y="52" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-111" value="-state: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="Os8hejt5Fy-a_zh2O_Aq-108">
+          <mxGeometry y="78" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-112" value="A" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="79" y="2300" width="71" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-113" value="B" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="2398" width="69" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-114" value="C" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="139" y="2398" width="70" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-115" value="D" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="79" y="2497" width="70" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-116" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.08;exitY=1.01;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-112" target="Os8hejt5Fy-a_zh2O_Aq-113">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="55" y="2373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-117" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.91;exitY=1.01;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-112" target="Os8hejt5Fy-a_zh2O_Aq-114">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="174" y="2373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-118" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.02;entryX=0.08;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-113" target="Os8hejt5Fy-a_zh2O_Aq-115">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="55" y="2472" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-119" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.02;entryX=0.92;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-114" target="Os8hejt5Fy-a_zh2O_Aq-115">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="174" y="2472" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-120" value="开始" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="285" y="2570" width="53" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-121" value="运行计时&#xa;是否满 1 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="244" y="2673" width="136" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-122" value="更新运行时间戳&#xa;运行时间累计 +1 秒" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="157" y="2902" width="183" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-123" value="写入运行时间 RAM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="159" y="3058" width="178" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-124" value="是否满足&#xa;出光条件" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="251" y="3177" width="122" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-125" value="刷新无出光时间戳&#xa;记录当前时刻" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="144" y="3391" width="174" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-126" value="出光计时&#xa;是否满 1 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="112" y="3532" width="136" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-127" value="累计出光时间 +1 秒&#xa;更新出光时间 RAM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="3767" width="183" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-128" value="RTC 保存&#xa;是否满 30 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="242" y="3901" width="144" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-129" value="连续无出光&#xa;是否达到 1 秒" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="425" y="3525" width="150" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-130" value="刷新两个时间戳&#xa;暂停出光时间累计" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="294" y="3767" width="172" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-131" value="使能 RTC 备份寄存器" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="154" y="4137" width="191" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-132" value="保存运行时间&#xa;DR2 / DR3" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="177" y="4256" width="145" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-133" value="保存出光时间&#xa;DR4 / DR5" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="177" y="4412" width="145" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-134" value="关闭 RTC 备份寄存器" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="154" y="4546" width="190" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-135" value="启动延时大于 0&#xa;且计时满 500ms" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="232" y="4664" width="166" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-136" value="更新启动延时时戳&#xa;剩余延时减 500ms" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="160" y="4922" width="176" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-137" value="结束" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="288" y="5056" width="53" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-138" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-120" target="Os8hejt5Fy-a_zh2O_Aq-121">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-139" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.22;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-121" target="Os8hejt5Fy-a_zh2O_Aq-122">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="2856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-140" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.48;exitY=1;entryX=0.48;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-122" target="Os8hejt5Fy-a_zh2O_Aq-123">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="238" y="3012" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-141" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=1;entryX=0.83;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-121" target="Os8hejt5Fy-a_zh2O_Aq-124">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="2856" />
+              <mxPoint x="375" y="3142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-142" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.17;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-123" target="Os8hejt5Fy-a_zh2O_Aq-124">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="3142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-143" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.12;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-124" target="Os8hejt5Fy-a_zh2O_Aq-125">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="231" y="3345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-144" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.36;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-125" target="Os8hejt5Fy-a_zh2O_Aq-126">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="3490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-145" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.22;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-126" target="Os8hejt5Fy-a_zh2O_Aq-127">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="112" y="3721" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-146" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.78;exitY=1;entryX=0.19;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-126" target="Os8hejt5Fy-a_zh2O_Aq-128">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="3721" />
+              <mxPoint x="248" y="3866" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-147" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.24;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-127" target="Os8hejt5Fy-a_zh2O_Aq-128">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="112" y="3866" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-148" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.78;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-124" target="Os8hejt5Fy-a_zh2O_Aq-129">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="3345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-149" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.23;exitY=1;entryX=0.63;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-129" target="Os8hejt5Fy-a_zh2O_Aq-130">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="435" y="3721" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-150" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.56;exitY=1;entryX=1;entryY=0.23;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-129" target="Os8hejt5Fy-a_zh2O_Aq-128">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="515" y="3721" />
+              <mxPoint x="515" y="3866" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-151" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.81;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-130" target="Os8hejt5Fy-a_zh2O_Aq-128">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="3866" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-152" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.23;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-128" target="Os8hejt5Fy-a_zh2O_Aq-131">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="249" y="4091" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-153" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.48;exitY=1.01;entryX=0.46;entryY=-0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-131" target="Os8hejt5Fy-a_zh2O_Aq-132">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="239" y="4221" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-154" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.47;exitY=0.99;entryX=0.47;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-132" target="Os8hejt5Fy-a_zh2O_Aq-133">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="239" y="4366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-155" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.46;exitY=0.99;entryX=0.48;entryY=-0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-133" target="Os8hejt5Fy-a_zh2O_Aq-134">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="239" y="4511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-156" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.22;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-134" target="Os8hejt5Fy-a_zh2O_Aq-135">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="249" y="4629" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-157" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.78;exitY=1;entryX=0.77;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-128" target="Os8hejt5Fy-a_zh2O_Aq-135">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="4091" />
+              <mxPoint x="380" y="4629" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-158" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.24;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-135" target="Os8hejt5Fy-a_zh2O_Aq-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="4876" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-159" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.75;exitY=1;entryX=0.9;entryY=-0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-135" target="Os8hejt5Fy-a_zh2O_Aq-137">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="381" y="4876" />
+              <mxPoint x="381" y="5021" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-160" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.09;entryY=-0.01;rounded=0;" edge="1" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-136" target="Os8hejt5Fy-a_zh2O_Aq-137">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="5021" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-161" value="" style="curved=1;startArrow=none;endArrow=none;exitX=0.87;exitY=0.99;entryX=0.46;entryY=0;rounded=0;" edge="1" visible="0" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-125" target="Os8hejt5Fy-a_zh2O_Aq-130">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="3490" />
+              <mxPoint x="365" y="3721" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-162" value="" style="curved=1;startArrow=none;endArrow=none;exitX=0.61;exitY=1;entryX=0.6;entryY=0;rounded=0;" edge="1" visible="0" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-122" target="Os8hejt5Fy-a_zh2O_Aq-123">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="3012" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-163" value="" style="curved=1;startArrow=none;endArrow=none;exitX=0.62;exitY=1.01;entryX=0.68;entryY=-0.01;rounded=0;" edge="1" visible="0" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-131" target="Os8hejt5Fy-a_zh2O_Aq-132">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="304" y="4221" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-164" value="" style="curved=1;startArrow=none;endArrow=none;exitX=0.64;exitY=0.99;entryX=0.64;entryY=0;rounded=0;" edge="1" visible="0" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-132" target="Os8hejt5Fy-a_zh2O_Aq-133">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="4366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Os8hejt5Fy-a_zh2O_Aq-165" value="" style="curved=1;startArrow=none;endArrow=none;exitX=0.68;exitY=0.99;entryX=0.62;entryY=-0.01;rounded=0;" edge="1" visible="0" parent="1" source="Os8hejt5Fy-a_zh2O_Aq-133" target="Os8hejt5Fy-a_zh2O_Aq-134">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="304" y="4511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
